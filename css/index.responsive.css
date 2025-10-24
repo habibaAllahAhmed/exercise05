@@ -1,0 +1,81 @@
+@media (max-width: 1300px) {
+
+    #Registration .container .image img {
+        width: 30%;
+    }
+
+    #Registration .container .box {
+        width: 280px;
+    }
+
+    #Registration .container .box h2 {
+        font-size: 22px;
+    }
+
+    #Filteration .container {
+        width: 275px;
+    }
+
+    #Data .cover {
+        overflow-x: auto;
+        width: 100%;
+    }
+
+    #Data table {
+        min-width: max-content;
+    }
+
+}
+
+@media (min-width: 371px) and (max-width: 1300px) {}
+
+@media (min-width: 577px) and (max-width: 1300px) {
+    #Registration .container .image img {
+        width: 25%;
+    }
+
+    #Registration .container .box {
+        width: 350px;
+    }
+
+    #Filteration .container {
+        width: 325px;
+    }
+
+}
+
+@media (min-width: 769px) and (max-width: 1300px) {
+    #Registration .container .image img {
+        width: 20%;
+    }
+
+    #Registration .container .box {
+        width: 400px;
+    }
+
+    #Registration .container .box h2 {
+        font-size: 23px;
+    }
+
+}
+
+@media (min-width: 992px) and (max-width: 1300px) {
+    #Registration .container .image img {
+        width: 15%;
+    }
+
+    #Registration .container .box {
+        width: 500px;
+    }
+
+    #Registration .container .box h2 {
+        font-size: 24px;
+    }
+
+}
+
+@media (min-width: 1181px) and (max-width: 1300px) {}
+
+@media (min-width: 1200px) and (max-width: 1300px) {}
+
+@media (min-width: 1300px) and (max-width: 1400px) {}

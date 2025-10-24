@@ -1,0 +1,138 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Exercise-05</title>
+    <meta name="description" content="student system">
+    <meta name="author" content="habiba">
+    <link rel="shortcut icon" href="img/10002.png" type="image/x-icon">
+    <link rel="stylesheet" href="css/all.min.css">
+    <link rel="stylesheet" href="css/bootstrap.min.css">
+    <link rel="stylesheet" href="css/index.css">
+    <link rel="stylesheet" href="css/index.responsive.css">
+</head>
+
+<body>
+
+    <section id="Registration" class="py-5">
+        <div class="container text-center">
+            <div class="image mb-5">
+                <img src="img/10001.png" alt="" class="img-fluid">
+            </div>
+            <div class="box m-auto p-4">
+                <h2 class="mb-4">Students System</h2>
+                <form data-type="add">
+                    <div class="input-group mb-3">
+                        <span class="input-group-text" id="basic-addon1"><i class="fa-solid fa-user"></i></span>
+                        <input type="text" class="form-control" name="firstName" placeholder="First Name *"
+                            aria-label="First Name" aria-describedby="basic-addon1" autocomplete="off"
+                            data-valid="false">
+                    </div>
+                    <div class="alert alert-danger text-start d-none" role="alert">
+                        This field is required
+                    </div>
+                    <div class="input-group mb-3">
+                        <span class="input-group-text" id="basic-addon1"><i class="fa-solid fa-user"></i></span>
+                        <input type="text" class="form-control" name="lastName" placeholder="Last Name *"
+                            aria-label="Last Name" aria-describedby="basic-addon1" autocomplete="off"
+                            data-valid="false">
+                    </div>
+                    <div class="alert alert-danger text-start d-none" role="alert">
+                        This field is required
+                    </div>
+                    <div class="input-group mb-3">
+                        <span class="input-group-text" id="basic-addon1"><i class="fa-solid fa-envelope"></i></span>
+                        <input type="email" class="form-control" name="email" placeholder="Email *" aria-label="email"
+                            aria-describedby="basic-addon1" autocomplete="off" data-valid="false">
+                    </div>
+                    <div class="alert alert-danger text-start d-none" role="alert">
+                        This field is required
+                    </div>
+                    <div class="input-group mb-3">
+                        <span class="input-group-text" id="basic-addon1"><i class="fa-solid fa-hashtag"></i></span>
+                        <input type="number" class="form-control" name="age" placeholder="Age *" aria-label="email"
+                            aria-describedby="basic-addon1" autocomplete="off" data-valid="false">
+                    </div>
+                    <div class="alert alert-danger text-start d-none" role="alert">
+                        This field is required
+                    </div>
+                    <div class="input-group mb-3">
+                        <span class="input-group-text" id="basic-addon1"><i
+                                class="fa-solid fa-mobile-button"></i></span>
+                        <input type="text" class="form-control" name="phone" placeholder="Phone *" aria-label="email"
+                            aria-describedby="basic-addon1" autocomplete="off" data-valid="false">
+                    </div>
+                    <div class="alert alert-danger text-start d-none" role="alert">
+                        This field is required
+                    </div>
+                    <button class="btn btn-success text-light w-100">Add</button>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <section id="Filtration" class="pb-5">
+        <div class="container">
+            <div class="input-group mb-3">
+                <span class="input-group-text" id="basic-addon1"><i class="fa-solid fa-magnifying-glass"></i></span>
+                <input type="text" class="form-control" name="search" placeholder="Search..." aria-label="email"
+                    aria-describedby="basic-addon1" autocomplete="off" data-valid="false">
+            </div>
+        </div>
+    </section>
+
+    <section id="Data" class="pb-5">
+        <div class="container">
+            <div class="alert alert-warning text-center" role="alert">
+                There are no data
+            </div>
+            <div class="cover">
+                <table class="table rounded-3 overflow-hidden">
+                    <thead class="table-dark">
+                        <tr>
+                            <th scope="col">#</th>
+                            <th scope="col">First Name</th>
+                            <th scope="col">Last Name</th>
+                            <th scope="col">Email</th>
+                            <th scope="col">Age</th>
+                            <th scope="col">Phone</th>
+                            <th scope="col">Option</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                    </tbody>
+                </table>
+            </div>
+        </div>
+    </section>
+    <!-- 
+    <div class="popup1">
+        <div class="box">
+            <h2>Edit</h2>
+            <hr>
+            <h2>Do you want to save changes?</h2>
+            <hr>
+            <button>Discard</button>
+            <button>yes , save.</button>
+        </div>
+    </div>
+
+    <div class="popup2">
+        <div class="box">
+            <h2>Delete</h2>
+            <hr>
+            <h2>Are you sure?</h2>
+            <hr>
+            <button>Discard</button>
+            <button>yes , delete.</button>
+        </div>
+    </div> -->
+
+    <script src="js/bootstrap.min.js"></script>
+    <script src="js/functions.js"></script>
+    <script src="js/index.js"></script>
+</body>
+
+</html>
